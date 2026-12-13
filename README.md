@@ -16,4 +16,6 @@ My favorite part of building a web app is figuring out what happens after a clic
 
 ### GitHub activity
 
+For current totals, see the GitHub contribution calendar below.
+
 ![GitHub contribution calendar, December 2025 – December 2026](./activity.svg)
