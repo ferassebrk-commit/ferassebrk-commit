@@ -1,18 +1,19 @@
-[![Ferasse Berkaoui — Junior Full-Stack Developer, Casablanca](./header.svg)](https://ferasse-berkaoui.vercel.app/)
+[![Ferasse Berkaoui · Junior Full-Stack Developer · Casablanca](./header.svg)](https://ferasse-berkaoui.vercel.app/)
 
-**[Portfolio ↗](https://ferasse-berkaoui.vercel.app/)**　 ·　 [LinkedIn](https://www.linkedin.com/in/ferassebrk/)　 ·　 [CV en français (PDF)](https://ferasse-berkaoui.vercel.app/CV-Ferasse-Berkaoui.pdf)
+<p align="center">
+<a href="https://ferasse-berkaoui.vercel.app/"><img src="./portfolio.svg" width="26%" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/ferassebrk/"><img src="./linkedin.svg" width="26%" alt="LinkedIn"></a>
+<a href="https://ferasse-berkaoui.vercel.app/CV-Ferasse-Berkaoui.pdf"><img src="./cv.svg" width="26%" alt="CV en français (PDF)"></a>
+</p>
 
-I'm a second-year full-stack development student at ISTA Roches Noires in Casablanca, looking for a **final-year internship (PFE)**. I enjoy turning everyday problems into data models and backend logic.
+I’m a second-year full-stack development student at **ISTA Roches Noires** in Casablanca. I’m looking for a **final-year internship (PFE)** where I can focus on backend development.
 
-I taught myself Django to build **Shift Manager**. A restaurant schedule looks simple until you factor in days off, absences and who can edit each shift. I built the database, access rules and React interface to handle those decisions.
+My favorite part of building a web app is figuring out what happens after a click. Who can change this record? What should the database enforce? How should the interface respond if something goes wrong?
 
-### Selected work
+### Languages & tools
 
-| Project | My contribution | Stack |
-| :--- | :--- | :--- |
-| **Dental Booking** | Designed the application and database for a two-person project and built part of the booking interface. | Laravel, React |
-| **[Sky Hotel](https://github.com/mohamedarouhi13-cyber/Projet_Hotel)** | Implemented the backend and reservation logic in a team of three. | PHP, SQL, JavaScript |
-| **MyBank** | Built the database and dashboard for tracking accounts, deposits, withdrawals and transfers. | PHP, SQL, JavaScript |
-| **[MoroCulture](https://github.com/ferassebrk-commit/MoroCulture)** | Designed and built my first responsive website, a guide to Moroccan culture. | HTML, CSS, Bootstrap |
+![Python, Django, PHP, Laravel, MySQL, React, JavaScript, HTML, CSS, Bootstrap, Git and VS Code](https://skillicons.dev/icons?i=python,django,php,laravel,mysql,react,js,html,css,bootstrap,git,vscode&theme=dark)
 
-[Explore all six projects and screenshots →](https://ferasse-berkaoui.vercel.app/#projects)
+### GitHub activity
+
+![GitHub contribution calendar, December 2025 – December 2026](./activity.svg)
